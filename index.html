@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>شحن الالعاب — اشحن كافة الألعاب بالاعلانات وتجميع النقاط</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2L20 7V17L12 22L4 17V7L12 2Z' fill='%23131922' stroke='%23f0b429' stroke-width='2'/%3E%3Cpath d='M12 6.5L16.5 11.2L12 17.5L7.5 11.2L12 6.5Z' fill='%2314b8a6'/%3E%3C/svg%3E" />
+  <meta name="description" content="موقع شحن الالعاب: شاهد إعلانات قصيرة، اجمع النقاط فورياً، واستبدلها بشدات ببجي، جواهر فري فاير، روبوكس، وبطاقات الألعاب العالمية عبر معرّف اللاعب." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" id="brand-home-link" aria-label="شحن الالعاب الرئيسية">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L20 7V17L12 22L4 17V7L12 2Z" stroke="#f0b429" stroke-width="2" fill="rgba(240,180,41,0.14)"/>
+            <path d="M12 6.5L16.5 11.2L12 17.5L7.5 11.2L12 6.5Z" fill="#14b8a6"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">شحن الالعاب</span>
+          <span class="brand-sub">شاهد واربح شدات وجواهر</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="القائمة الرئيسية">
+        <a href="#home" class="nav-link active">الرئيسية</a>
+        <a href="#earn" class="nav-link">شاهد واربح</a>
+        <a href="#games" class="nav-link">الألعاب والشحن</a>
+        <a href="#history" class="nav-link">سجل العمليات</a>
+        <a href="#how" class="nav-link">كيف يعمل</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#history" class="wallet-pill" id="header-wallet-btn" title="رصيد النقاط الحالي">
+          <span class="wallet-coin" aria-hidden="true">★</span>
+          <span class="wallet-amount tabular" id="header-points">0</span>
+          <span class="wallet-label">نقطة</span>
+        </a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="فتح القائمة" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="قائمة الجوال">
+    <a href="#home" class="nav-link">الرئيسية</a>
+    <a href="#earn" class="nav-link">شاهد واربح</a>
+    <a href="#games" class="nav-link">الألعاب والشحن</a>
+    <a href="#history" class="nav-link">سجل العمليات</a>
+    <a href="#how" class="nav-link">كيف يعمل</a>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-frame">
+          <img src="assets/hero.jpg" alt="وحدة تحكم ألعاب مع عملات ذهبية وجواهر كريستال" class="hero-bg" />
+          <div class="hero-scrim" aria-hidden="true"></div>
+          <div class="hero-content">
+            <span class="hero-kicker">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l7.1-1.01L12 2z"/>
+              </svg>
+              منصة شحن الألعاب عبر النقاط والإعلانات
+            </span>
+            <h1 class="hero-title">شحن الالعاب مجاناً عبر مشاهدة الإعلانات</h1>
+            <p class="hero-desc">
+              شاهد إعلانات قصيرة يومياً، اجمع النقاط في محفظتك فوراً، واستبدلها بشدات ببجي موبايل، جواهر فري فاير، روبوكس، وبطاقات الألعاب العالمية باستخدام معرّف اللاعب (ID) فقط وبدون كلمة مرور.
+            </p>
+            <div class="hero-cta">
+              <button type="button" class="btn btn-gold btn-lg" id="hero-watch-btn">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                ابدأ جمع النقاط الآن
+              </button>
+              <a href="#games" class="btn btn-secondary btn-lg">تصفح كافة الألعاب</a>
+            </div>
+            <div class="hero-metrics">
+              <div class="metric-item">
+                <span class="metric-val tabular">12+</span>
+                <span class="metric-lbl">لعبة وبطاقة مدعومة</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-val tabular">+90</span>
+                <span class="metric-lbl">نقطة لكل إعلان مميز</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-val tabular">300</span>
+                <span class="metric-lbl">أقل حد للاستبدال</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-val">بدون باسورد</span>
+                <span class="metric-lbl">شحن آمن بالآيدي</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Watch & Earn Center -->
+    <section class="section" id="earn">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">مركز الإعلانات وتجميع النقاط</h2>
+            <p class="section-subtitle">أكمل مشاهدة الإعلان حتى نهاية العداد ليتم التحقق وإضافة النقاط إلى رصيدك مباشرة.</p>
+          </div>
+          <span class="streak-badge tabular" id="remaining-ads-badge">متبقي اليوم: 20 / 20 إعلان</span>
+        </div>
+
+        <div class="earn-layout">
+          <div>
+            <div class="ads-grid" id="ads-grid">
+              <!-- Populated dynamically by app.js -->
+            </div>
+
+            <div class="daily-limit-bar">
+              <div class="daily-limit-info">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14b8a6" stroke-width="2" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="M9 12l2 2 4-4"/>
+                </svg>
+                <span>نظام حماية النقاط مفعّل: <strong>يتوقف العداد تلقائياً عند مغادرة الصفحة</strong> لضمان احتساب المشاهدة الحقيقية.</span>
+              </div>
+              <span class="tabular" id="today-earned-label" style="color: var(--gold); font-weight: 800; font-size: 0.9rem;">مكتسب اليوم: 0 نقطة</span>
+            </div>
+          </div>
+
+          <div class="bonus-stack">
+            <!-- Daily Login Bonus -->
+            <div class="side-panel">
+              <div class="side-panel-head">
+                <h3>المكافأة اليومية</h3>
+                <span class="streak-badge tabular" id="streak-label">سلسلة: 1 يوم</span>
+              </div>
+              <p>احصل على نقاط مجانية كل 24 ساعة وتزداد المكافأة مع استمرارك اليومي.</p>
+              <button type="button" class="btn btn-teal" style="width:100%;" id="daily-bonus-btn">
+                استلم +100 نقطة مجاناً
+              </button>
+            </div>
+
+            <!-- Daily Challenge -->
+            <div class="side-panel">
+              <div class="side-panel-head">
+                <h3>تحدي الإعلانات اليومي</h3>
+                <span class="reward-chip tabular">+150 نقطة</span>
+              </div>
+              <p>شاهد 5 إعلانات اليوم لفتح مكافأة التحدي الإضافية تلقائياً.</p>
+              <div class="progress-track">
+                <div class="progress-fill" id="challenge-progress-fill"></div>
+              </div>
+              <div class="progress-meta">
+                <span id="challenge-progress-text" class="tabular">0 / 5 إعلانات</span>
+                <span id="challenge-status-text">قيد الإنجاز</span>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" style="width:100%;" id="claim-challenge-btn" disabled>
+                أكمل 5 إعلانات لفتح المكافأة
+              </button>
+            </div>
+
+            <!-- Referral Bonus -->
+            <div class="side-panel">
+              <div class="side-panel-head">
+                <h3>دعوة الأصدقاء</h3>
+                <span class="reward-chip tabular">+200 نقطة</span>
+              </div>
+              <p>شارك كود الدعوة الخاص بك واحصل على نقاط عند تسجيل أصدقائك.</p>
+              <div class="referral-row">
+                <div class="referral-code" id="referral-code-text">SHAHN-2026</div>
+                <button type="button" class="btn btn-secondary btn-sm" id="copy-ref-btn">نسخ الكود</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- All Games Catalog -->
+    <section class="section" id="games">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">شحن كافة الألعاب والبطاقات</h2>
+            <p class="section-subtitle">اختر لعبتك المفضلة لاستبدال النقاط بشدات، جواهر، عملات رقمية أو بطاقات شحن.</p>
+          </div>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="filter-strip" id="filter-strip" role="tablist" aria-label="تصنيف الألعاب">
+            <button type="button" class="filter-btn active" data-cat="all" role="tab">الكل</button>
+            <button type="button" class="filter-btn" data-cat="br" role="tab">باتل رويال</button>
+            <button type="button" class="filter-btn" data-cat="action" role="tab">أكشن وشوتر</button>
+            <button type="button" class="filter-btn" data-cat="sandbox" role="tab">عالم مفتوح وRPG</button>
+            <button type="button" class="filter-btn" data-cat="strategy" role="tab">رياضة واستراتيجية</button>
+            <button type="button" class="filter-btn" data-cat="cards" role="tab">بطاقات رقمية</button>
+          </div>
+
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input type="search" id="game-search" class="search-input" placeholder="ابحث عن لعبة (ببجي، فري فاير، روبوكس...)" aria-label="ابحث عن لعبة" />
+          </div>
+        </div>
+
+        <div class="games-grid" id="games-grid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Wallet & History -->
+    <section class="section" id="history">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">محفظتي وسجل العمليات</h2>
+            <p class="section-subtitle">تابع جميع نقاطك المكتسبة من الإعلانات وطلبات الشحن المستبدلة في مكان واحد.</p>
+          </div>
+          <button type="button" class="btn btn-ghost btn-sm" id="reset-demo-btn">إعادة ضبط البيانات التجريبية</button>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-card">
+            <div class="label">الرصيد الحالي</div>
+            <div class="value gold tabular" id="stat-balance">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="label">إجمالي النقاط المكتسبة</div>
+            <div class="value tabular" id="stat-earned">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="label">الإعلانات المشاهدة</div>
+            <div class="value teal tabular" id="stat-ads">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="label">طلبات الشحن المكتملة</div>
+            <div class="value tabular" id="stat-orders">0</div>
+          </div>
+        </div>
+
+        <div class="history-card">
+          <div class="history-toolbar">
+            <div class="history-tabs" id="history-tabs">
+              <button type="button" class="tab-btn active" data-filter="all">الكل</button>
+              <button type="button" class="tab-btn" data-filter="earn">المكافآت والإعلانات</button>
+              <button type="button" class="tab-btn" data-filter="redeem">طلبات الشحن</button>
+            </div>
+            <span class="tabular" id="history-count" style="font-size: 0.82rem; color: var(--text-muted); font-weight: 700;">0 عملية</span>
+          </div>
+
+          <div class="table-wrap">
+            <table class="history-table">
+              <thead>
+                <tr>
+                  <th>العملية / اللعبة</th>
+                  <th>التفاصيل / الآيدي</th>
+                  <th>النقاط</th>
+                  <th>الحالة</th>
+                  <th>الوقت</th>
+                </tr>
+              </thead>
+              <tbody id="history-tbody">
+                <!-- Populated dynamically by app.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works & FAQ -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">كيف يعمل موقع شحن الالعاب؟</h2>
+            <p class="section-subtitle">ثلاث خطوات بسيطة لتحصل على شداتك وجواهرك مجاناً وبطريقة آمنة تماماً.</p>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-num tabular">1</div>
+            <h3>شاهد الإعلانات القصيرة</h3>
+            <p>اختر أحد إعلانات الفيديو أو المكافآت اليومية وأكمل المشاهدة حتى انتهاء العداد الزمني للتحقق التلقائي.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num tabular">2</div>
+            <h3>اجمع النقاط في محفظتك</h3>
+            <p>تُضاف النقاط فورياً إلى رصيدك ويمكنك مضاعفتها عبر تحدي الإعلانات اليومي والمكافأة المتتالية وكود الدعوة.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num tabular">3</div>
+            <h3>استبدلها بالشدات والجواهر</h3>
+            <p>اختر لعبتك، حدّد الباقة المناسبة، أدخل معرّف اللاعب (Player ID) فقط، وأكّد الطلب ليصلك إيصال الشحن.</p>
+          </article>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-trigger">
+              <span>هل يطلب الموقع كلمة مرور حسابي في اللعبة؟</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-panel">لا إطلاقاً. يتم الشحن باستخدام معرّف اللاعب العام (Player ID) فقط، أما البطاقات الرقمية مثل جوجل بلاي وبلايستيشن فيظهر لك كود الشحن مباشرة في سجل العمليات.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger">
+              <span>كم أحتاج من النقاط لشحن أول باقة؟</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-panel">تبدأ أصغر باقة من 300 نقطة فقط (مثل 60 شدة ببجي أو 100 جوهرة فري فاير). وبفضل هدية الترحيب والمكافأة اليومية يمكنك الوصول إليها خلال دقائق قليلة.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger">
+              <span>هل يتم حفظ نقاطي وطلباتي إذا أغلقت المتصفح؟</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-panel">نعم، تُحفظ جميع بياناتك الحالية محلياً داخل المتصفح (LocalStorage) في النسخة الجاهزة للتجربة، وعند ربط الموقع بقاعدة بيانات وسيرفر تصبح متزامنة عبر جميع الأجهزة.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger">
+              <span>كيف يمكن لصاحب الموقع ربط إعلانات حقيقية ومزودي الشحن؟</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-panel">تم تجهيز ملف <code>app.js</code> بإعدادات واضحة باسم <code>SHAHN_AD_CONFIG</code> لربط شبكات الإعلانات المكافأة (مثل AdSense / AdMob / Monetag / Unity Ads) وبوابة إرسال طلبات الشحن API مع التحقق من السيرفر لمنع التلاعب بالنقاط.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#home" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L20 7V17L12 22L4 17V7L12 2Z" stroke="#f0b429" stroke-width="2" fill="rgba(240,180,41,0.14)"/>
+                <path d="M12 6.5L16.5 11.2L12 17.5L7.5 11.2L12 6.5Z" fill="#14b8a6"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-title">شحن الالعاب</span>
+              <span class="brand-sub">شاهد واربح شدات وجواهر</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            موقع عربي متكامل وجاهز للتخصيص والنشر لشحن جميع الألعاب الشهيرة والبطاقات الرقمية عبر نظام الإعلانات وتجميع النقاط.
+          </p>
+          <div class="notice-bar">
+            ملاحظة تشغيلية: هذه النسخة تعمل بوضع المحاكاة المحلية (Demo Mode) لتجربة الإعلانات والمحفظة والطلبات فوراً دون خادم. لتفعيل الشحن الفعلي والربح من الإعلانات يُنصح بربطها بسيرفر خلفي (Backend) وشبكة إعلانات معتمدة.
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>أقسام الموقع</h4>
+          <ul class="footer-links">
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#earn">شاهد واربح النقاط</a></li>
+            <li><a href="#games">الألعاب والبطاقات</a></li>
+            <li><a href="#history">سجل العمليات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>الألعاب الأكثر طلباً</h4>
+          <ul class="footer-links">
+            <li><a href="#games" data-open-game="pubg">ببجي موبايل (شدات UC)</a></li>
+            <li><a href="#games" data-open-game="freefire">فري فاير (جواهر)</a></li>
+            <li><a href="#games" data-open-game="roblox">روبلكس (Robux)</a></li>
+            <li><a href="#games" data-open-game="giftcards">بطاقات جوجل بلاي</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 شحن الالعاب — جميع الحقوق محفوظة.</span>
+        <span>مصمم بواجهة عربية سريعة ومتوافقة مع الجوال والكمبيوتر.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Ad Watch Modal -->
+  <div class="modal-backdrop" id="ad-modal" role="dialog" aria-modal="true" aria-labelledby="ad-modal-title">
+    <div class="modal-dialog ad-dialog">
+      <div class="modal-header">
+        <div>
+          <h3 class="modal-title" id="ad-modal-title">مشاهدة إعلان مكافأ</h3>
+          <div class="modal-sub" id="ad-modal-sub">أكمل المشاهدة لاستلام النقاط</div>
+        </div>
+        <button type="button" class="close-btn" id="ad-modal-close" aria-label="إغلاق">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="ad-stage">
+          <span class="ad-sponsor-tag">إعلان تجريبي • Rewarded Ad</span>
+          <div class="ad-timer-ring">
+            <svg width="84" height="84" viewBox="0 0 84 84">
+              <circle cx="42" cy="42" r="36" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6"/>
+              <circle id="ad-ring-circle" cx="42" cy="42" r="36" fill="none" stroke="#f0b429" stroke-width="6" stroke-linecap="round" stroke-dasharray="226.19" stroke-dashoffset="0"/>
+            </svg>
+            <span class="ad-timer-number tabular" id="ad-timer-num">10</span>
+          </div>
+          <h4 id="ad-creative-title">عرض حصري للاعبين — بطاقات ألعاب بخصم 20%</h4>
+          <p id="ad-creative-desc">يتم هنا عرض فيديو أو إعلان شبكتك الإعلانية (AdMob / AdSense / Monetag). ابقَ في هذه الصفحة حتى يكتمل العداد.</p>
+          <div class="ad-paused-banner" id="ad-paused-banner">تم إيقاف العداد مؤقتاً لأنك غادرت الصفحة — عُد لإكمال المشاهدة</div>
+          <div class="ad-progress-bar">
+            <div class="ad-progress-inner" id="ad-progress-inner"></div>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn-gold btn-lg" style="width:100%;" id="ad-claim-btn" disabled>
+          انتظر انتهاء الإعلان...
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Game Redemption Modal -->
+  <div class="modal-backdrop" id="redeem-modal" role="dialog" aria-modal="true" aria-labelledby="redeem-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-game-head">
+          <div class="modal-game-thumb" id="redeem-thumb"></div>
+          <div>
+            <h3 class="modal-title" id="redeem-modal-title">شحن اللعبة</h3>
+            <div class="modal-sub" id="redeem-modal-sub">اختر الباقة وأدخل الآيدي</div>
+          </div>
+        </div>
+        <button type="button" class="close-btn" id="redeem-modal-close" aria-label="إغلاق">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="redeem-modal-body">
+        <!-- Populated dynamically by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
